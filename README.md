@@ -69,6 +69,4 @@ Tasks use a `parentId` field to reference their parent task. The UI recursively 
 
 ## License
 
-MIT 
-
 @By Serhat Acar
